@@ -8,4 +8,4 @@ If the above image is unreadable, [Click here to view the PERT Chart](https://by
 
 # Gantt Chart
 
-[LittleRoot-Gantt-Chart.xlsx](https://github.com/user-attachments/files/33216669/LittleRoot-Gantt-Chart.xlsx)
+[View LittleRoot Gantt Chart](https://byu.box.com/s/t43aq1baamay42ucd2ee4kvpyq7ira52) OR [Download LittleRoot Gantt Chart](https://github.com/user-attachments/files/33216669/LittleRoot-Gantt-Chart.xlsx)
