@@ -2,3 +2,4 @@
 
 - Week 1: [09-26-2026](https://byu.box.com/s/fmzwq5vewmf9x6hdq4qmc27ouqljkk18)
 - Week 2: [10-03-2026](https://byu.box.com/s/x8lyi1n55oielkapvtyskrzhodiytp2m)
+- Week 3: [10-10-2026](https://byu.box.com/s/htfaasqo5jww7g01b63ud5xdnnprqq8f)
