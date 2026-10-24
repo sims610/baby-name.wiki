@@ -19,6 +19,7 @@ Show a user finding the favorites page to review names they liked from previous 
 - Favourites
 - About page
 - Persistent storage
+- Forgot password
 
 
 ### Demo 3
