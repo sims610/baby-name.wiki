@@ -12,12 +12,16 @@ Show a user creating an account, generating names, saving the favorite names in 
 - Name Generation feature
 - Gender Selection
 
+Added (Not originally planned this Demo)
+- About Page
+- Swipe to like feature
+
 
 ### Demo 2
 Show a user finding the favorites page to review names they liked from previous sessions.
 
-- Favourites
-- About page
+- Favorites
+- About page (Done in Demo 1)
 - Persistent storage
 - Forgot password
 
@@ -25,7 +29,7 @@ Show a user finding the favorites page to review names they liked from previous 
 ### Demo 3
 Show a user clicking on a favorite name to learn more about the name origins and meaning.
 
-- Swipe to like feature
+- Swipe to like feature (Done in Demo 1)
 - Name details:
     - Name origins
     - Name meaning
@@ -37,8 +41,6 @@ Show a husband and wife account connect in order to find shared favourites.
     - Connection status (pending, connected, disconnected)
 - AI name modernization
 - PWA for phones
-
-
 
 
 ### Features (for reference)
